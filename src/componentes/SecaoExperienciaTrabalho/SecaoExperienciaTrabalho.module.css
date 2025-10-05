@@ -41,9 +41,9 @@
   position: absolute;
   content: "";
   display: block;
-  width: 100px; /* ou 40%, depende do visual desejado */
+  width: 100px; 
   height: 4px;
-  background-color: var(--color-accent); /* ou #feb633 */
+  background-color: var(--color-accent); 
   left: 0;
   right: 0;
   margin: 0 auto;
@@ -63,4 +63,37 @@
     margin: 0 auto;
     justify-content: center;
 
+}
+@media (max-width: 768px) {
+    .container_texto {
+        width: 90%;
+    }
+
+    .container_texto h2 {
+        font-size: 32px;
+    }
+
+    .container_texto p {
+        font-size: 16px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .secao_trabalho {
+        padding: 60px 15px;
+    }
+
+    .container_texto h2 {
+        font-size: 26px;
+    }
+
+    .container_texto p {
+        font-size: 14px;
+    }
+
+    .container_card {
+        flex-direction: column;
+        align-items: center;
+    }
 }
