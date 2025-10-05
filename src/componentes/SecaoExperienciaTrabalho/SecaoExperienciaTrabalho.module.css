@@ -1,0 +1,66 @@
+.secao_trabalho {
+    width: 100%;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    
+}
+.claro {
+    background-color: var(--color-surface);
+  
+    
+}
+.escuro {
+    background-color: var(--color-escuro);
+    color: var(--color-border);
+    
+    
+}
+.container_texto{
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 768px;
+    text-align: center;
+    gap: 30px;
+}
+.container_texto h2 {
+    position: relative;
+    text-transform: capitalize;
+    font-size: 45px;
+    color: var(--color-primary-text);
+    font-weight: 700;
+
+}
+.container_texto h2::after {
+  position: absolute;
+  content: "";
+  display: block;
+  width: 100px; /* ou 40%, depende do visual desejado */
+  height: 4px;
+  background-color: var(--color-accent); /* ou #feb633 */
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.container_texto p{
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+    color: var(--color-secondary-text);
+}
+.container_card {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1024px;
+    margin: 0 auto;
+    justify-content: center;
+
+}

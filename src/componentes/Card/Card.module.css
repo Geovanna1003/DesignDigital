@@ -1,0 +1,35 @@
+.card {
+    display: flex;
+    flex: 1 1 300px;
+    flex-direction: column;
+    padding: 70px 30px;
+    border: 1px solid var(--color-border-claro);
+    gap: 20px;
+    cursor: pointer;
+}
+.card:hover {
+  background-color: #feb633;
+  color: black;
+  transition: all 1s;
+}
+.card span {
+  font-size: 16px;
+}
+.card h3 {
+    font-size: 24px;
+    
+}
+.card small {
+    font-style: italic;
+    font-size: 24px;
+}
+.card p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+}
+.escuroBorda {
+  border: none;
+  border: 1px solid var(--color-border-card);
+  
+}

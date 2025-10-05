@@ -1,0 +1,59 @@
+.container_footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.claro {
+  background-color: var(--color-white);
+  color: var(--color-dark);
+  
+}
+
+.escuro {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  
+}
+
+    
+
+.footer {
+    padding: 100px 0px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.info_footer {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+}
+.icone_rede {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    max-width: 375px;
+    padding: 0px 5px;
+    cursor: pointer;
+
+}
+.copyright {
+    color: var(--color-secondary-text);
+    text-align: center;
+    width: 100%;
+    font-weight: 600;
+    padding: 20px 0px;
+
+    
+}
+.copyright span {
+    color: var(--color-yellow-accent);
+}
